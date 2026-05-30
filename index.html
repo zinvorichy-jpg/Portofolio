@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F172A" />
+  <meta name="description" content="Richy ZINVO — Photographe • Vidéaste • Créateur de contenu à Porto-Novo, Bénin" />
+  <title>Richy ZINVO — Photographe & Vidéaste</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <header class="navbar" id="navbar">
+    <div class="navbar__inner">
+      <a href="#hero" class="navbar__logo">R<span>Z</span></a>
+
+      <nav class="navbar__nav" id="navMenu" role="navigation" aria-label="Navigation principale">
+        <ul class="navbar__list">
+          <li><a href="#about"    class="nav-link">À propos</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#skills"   class="nav-link">Compétences</a></li>
+          <li><a href="#projects" class="nav-link">Projets</a></li>
+          <li><a href="#contact"  class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="navbar__burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav-overlay" id="navOverlay"></div>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero" id="hero">
+    <div class="hero__grain" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Freelance — Porto-Novo, Bénin</p>
+      <h1 class="hero__name reveal">Richy <em>ZINVO</em></h1>
+      <p class="hero__role reveal">Photographe&nbsp;•&nbsp;Vidéaste&nbsp;•&nbsp;Créateur&nbsp;de&nbsp;contenu</p>
+      <p class="hero__slogan reveal"><em>"Donner vie aux idées à travers l'image."</em></p>
+      <div class="hero__cta reveal">
+        <a href="#projects" class="btn btn--primary">Voir mes projets</a>
+        <a href="#contact"  class="btn btn--ghost">Me contacter</a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- ══ À PROPOS ══ -->
+  <section class="about section" id="about">
+    <div class="section__divider section__divider--top" aria-hidden="true"></div>
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <span class="section__label">À propos</span>
+          <h2 class="section__title">L'art de <em>capturer</em> l'instant</h2>
+          <p>Photographe et vidéaste freelance basé à Porto-Novo, au Bénin, je transforme chaque vision en image forte. Passionné par la lumière, la composition et le récit visuel, j'accompagne particuliers, marques et entrepreneurs dans la création de contenus qui marquent les esprits.</p>
+          <p>Mon approche mêle rigueur technique et sensibilité artistique pour produire des visuels authentiques, cinématographiques et percutants — adaptés aux réseaux sociaux comme aux productions professionnelles.</p>
+          <ul class="about__list">
+            <li><i class="fa-solid fa-location-dot"></i> Porto-Novo, Bénin</li>
+            <li><i class="fa-solid fa-briefcase"></i> Entrepreneur indépendant</li>
+            <li><i class="fa-solid fa-language"></i> Français (courant) · Anglais (notions)</li>
+          </ul>
+        </div>
+        <div class="about__photo-wrapper reveal">
+          <div class="about__photo-frame">
+            <div class="about__photo-placeholder">
+              <i class="fa-solid fa-camera"></i>
+              <img src="IMG_6479.png">
+            </div>
+          </div>
+          <div class="about__photo-deco" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+    <div class="section__divider section__divider--bottom" aria-hidden="true"></div>
+  </section>
+
+  <!-- ══ SERVICES ══ -->
+  <section class="services section" id="services">
+    <div class="container">
+      <span class="section__label text-center reveal">Ce que je fais</span>
+      <h2 class="section__title text-center reveal">Mes <em>Services</em></h2>
+
+      <div class="services__grid">
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <i class="fa-solid fa-camera-retro"></i>
+          </div>
+          <h3 class="card__title">Photographie</h3>
+          <p class="card__desc">Portraits, événements, packshots et couvertures professionnelles. Chaque cliché est pensé pour raconter une histoire et valoriser votre image.</p>
+          <ul class="card__tags">
+            <li>Portrait</li><li>Événementiel</li><li>Editorial</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <i class="fa-solid fa-film"></i>
+          </div>
+          <h3 class="card__title">Vidéographie</h3>
+          <p class="card__desc">Films promotionnels, couvertures d'événements, teasers et reels captivants. De la prise de vue au montage, je gère toute la chaîne de production.</p>
+          <ul class="card__tags">
+            <li>Promo</li><l moi>Événementiel</li><li>Montage</li>
+          </ul>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+          </div>
+          <h3 class="card__title">Création de contenu</h3>
+          <p class="card__desc">Stratégie visuelle et production de contenu digital pour vos réseaux sociaux. Visuels, vidéos et formats adaptés à chaque plateforme.</p>
+          <ul class="card__tags">
+            <li>Social Media</li><li>Design</li><li>Stratégie</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ COMPÉTENCES ══ -->
+  <section class="skills section" id="skills">
+    <div class="section__divider section__divider--top" aria-hidden="true"></div>
+    <div class="container">
+      <span class="section__label text-center reveal">Expertise</span>
+      <h2 class="section__title text-center reveal">Mes <em>Compétences</em></h2>
+
+      <div class="skills__grid">
+        <div class="skills__col reveal">
+          <h3 class="skills__col-title">Métier</h3>
+
+          <div class="skill">
+            <div class="skill__header"><span>Photographie</span><span>65%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="65"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__header"><span>Vidéographie</span><span>65%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="65"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__header"><span>Cadrage & Composition</span><span>65%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="65"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__header"><span>Storytelling visuel</span><span>65%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="65"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__header"><span>Montage vidéo</span><span>65%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="65"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__header"><span>Direction de prise de vue</span><span>65%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="65"></div></div>
+          </div>
+        </div>
+
+        <div class="skills__col reveal">
+          <h3 class="skills__col-title">Outils & Digital</h3>
+
+          <div class="skill">
+            <div class="skill__header"><span>Canva</span><span>80%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="80"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__header"><span>CapCut</span><span>65%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="65"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__header"><span>Meta Business Suite</span><span>65%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="65"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__header"><span>Création de contenu digital</span><span>65%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="65"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__header"><span>Marketing digital</span><span>40%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="40"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill__header"><span>Négociation commerciale</span><span>40%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-width="40"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section__divider section__divider--bottom" aria-hidden="true"></div>
+  </section>
+
+  <!-- ══ PROJETS ══ -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <span class="section__label text-center reveal">Portfolio</span>
+      <h2 class="section__title text-center reveal">Mes <em>Projets</em></h2>
+
+      <div class="projects__grid">
+
+        <article class="project-card reveal">
+          <div class="project-card__visual">
+            <div class="project-card__overlay">
+              <i class="fa-solid fa-camera"></i>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Photographie</span>
+            <h3 class="project-card__title">Séances photo professionnelles</h3>
+            <p class="project-card__desc">Réalisation de séances photo à destination de professionnels, créateurs et marques souhaitant une identité visuelle forte et cohérente.</p>
+            <div class="project-card__footer">
+              <span><i class="fa-solid fa-circle-check"></i> Portfolio personnel</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__visual project-card__visual--video">
+            <div class="project-card__overlay">
+              <i class="fa-solid fa-clapperboard"></i>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <span class="project-card__tag">Vidéo & Contenu</span>
+            <h3 class="project-card__title">Contenus vidéo promotionnels</h3>
+            <p class="project-card__desc">Création de vidéos promotionnelles et de reels pour les réseaux sociaux, incluant couvertures d'événements et visuels de marque percutants.</p>
+            <div class="project-card__footer">
+              <span><i class="fa-solid fa-circle-check"></i> Divers clients</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ══ -->
+  <section class="contact section" id="contact">
+    <div class="section__divider section__divider--top" aria-hidden="true"></div>
+    <div class="container">
+      <span class="section__label text-center reveal">Travaillons ensemble</span>
+      <h2 class="section__title text-center reveal">Me <em>Contacter</em></h2>
+
+      <div class="contact__grid">
+
+        <div class="contact__info reveal">
+          <p class="contact__intro">Vous avez un projet, une idée, une collaboration en tête ? Je suis disponible pour échanger et vous accompagner.</p>
+          <ul class="contact__details">
+            <li>
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Localisation</strong>
+                <span>Porto-Novo, Bénin</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa-brands fa-whatsapp"></i>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>À renseigner</span>
+              </div>
+            </li>
+            <li>
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <span>À renseigner</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="contact__form-wrapper reveal">
+          <form class="contact__form" id="contactForm" action="https://formspree.io/f/xlgvvybo" method="POST" novalidate>
+            <div class="form__group">
+              <label for="name">Nom complet <span aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" placeholder="Votre nom" autocomplete="name" required />
+              <span class="form__error" id="nameError"></span>
+            </div>
+            <div class="form__group">
+              <label for="email">Adresse e-mail <span aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" placeholder="votre@email.com" autocomplete="email" required />
+              <span class="form__error" id="emailError"></span>
+            </div>
+            <div class="form__group">
+              <label for="subject">Sujet</label>
+              <input type="text" id="subject" name="subject" placeholder="Objet de votre message" />
+            </div>
+            <div class="form__group">
+              <label for="message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Décrivez votre projet…" required></textarea>
+              <span class="form__error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+              <span class="btn__text">Envoyer le message</span>
+              <span class="btn__loading" aria-hidden="true"><i class="fa-solid fa-spinner fa-spin"></i></span>
+            </button>
+            <div class="form__feedback" id="formFeedback" role="alert" aria-live="polite"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+    <div class="section__divider section__divider--bottom" aria-hidden="true"></div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="#hero" class="footer__logo">R<span>Z</span></a>
+        <p class="footer__tagline"><em>Donner vie aux idées à travers l'image.</em></p>
+        <div class="footer__social">
+          <a href="#" class="social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" class="social-link" aria-label="TikTok" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© <span id="year"></span> Richy ZINVO — Tous droits réservés.</p>
+        <a href="#hero" class="footer__back-top" aria-label="Retour en haut">
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
